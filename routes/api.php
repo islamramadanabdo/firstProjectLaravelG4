@@ -26,3 +26,6 @@ Route::get("/doctors/{id}" , [DoctorsController::class , "show"]);
 Route::put("/doctors/{id}/update" , [DoctorsController::class , "update"]);
 
 Route::delete("/doctors/{id}" , [DoctorsController::class , "destroy"]);
+
+
+// this is comment after push to github
